@@ -1,0 +1,21 @@
+source,source_port,destination,destination_port,protocol,pid,process,service_name_by_port,windows_service_name,dependency_type
+127.0.0.1,5001,127.0.0.1,50084,tcp,9480,agent.exe,unknown,datadogagent,outbound
+10.2.1.7,49987,34.238.100.42,443,tcp,9368,Adobe CEF Helper.exe,https,N/A,outbound
+10.2.1.7,51646,168.63.129.16,80,tcp,3356,WaAppAgent.exe,http,RdAgent,outbound
+127.0.0.1,50084,127.0.0.1,5001,tcp,8040,process-agent.exe,unknown,datadog-process-agent,outbound
+10.2.1.7,49988,34.238.100.42,443,tcp,9368,Adobe CEF Helper.exe,https,N/A,outbound
+127.0.0.1,50081,127.0.0.1,5001,tcp,4480,trace-agent.exe,unknown,datadog-trace-agent,outbound
+127.0.0.1,5001,127.0.0.1,50081,tcp,9480,agent.exe,unknown,datadogagent,outbound
+10.2.1.7,49986,34.238.100.42,443,tcp,9368,Adobe CEF Helper.exe,https,N/A,outbound
+10.2.1.7,51674,20.50.88.242,443,tcp,5908,pwsh.exe,https,N/A,outbound
+10.2.1.7,51667,20.50.88.242,443,tcp,3136,pwsh.exe,https,N/A,outbound
+127.0.0.1,50079,127.0.0.1,5001,tcp,4480,trace-agent.exe,unknown,datadog-trace-agent,outbound
+127.0.0.1,50045,127.0.0.1,5001,tcp,9480,agent.exe,unknown,datadogagent,outbound
+10.2.1.7,51677,10.2.0.28,8080,tcp,7388,python.exe,unknown,N/A,outbound
+127.0.0.1,50044,127.0.0.1,5001,tcp,9480,agent.exe,unknown,datadogagent,outbound
+127.0.0.1,5001,127.0.0.1,50079,tcp,9480,agent.exe,unknown,datadogagent,outbound
+10.2.1.7,49889,168.63.129.16,32526,tcp,3252,WindowsAzureGuestAgent.exe,unknown,WindowsAzureGuestAgent,outbound
+10.2.1.7,3389,10.2.3.5,40778,tcp,468,svchost.exe,unknown,TermService,outbound
+127.0.0.1,5001,127.0.0.1,50045,tcp,9480,agent.exe,unknown,datadogagent,outbound
+127.0.0.1,5001,127.0.0.1,50044,tcp,9480,agent.exe,unknown,datadogagent,outbound
+10.2.1.7,51236,3.233.158.74,443,tcp,9480,agent.exe,https,datadogagent,outbound
